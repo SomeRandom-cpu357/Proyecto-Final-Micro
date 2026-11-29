@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "author": "SomeRandom",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": 25.8, "left": 127.6, "attrs": {} },
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 19.2, "left": -4.76, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn1",
+      "top": 116.2,
+      "left": 176.8,
+      "rotate": 90,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn2",
+      "top": 116.2,
+      "left": 215.2,
+      "rotate": 90,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn3",
+      "top": 116.2,
+      "left": 253.6,
+      "rotate": 90,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn4",
+      "top": 116.2,
+      "left": 292,
+      "rotate": 90,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-analog-joystick",
+      "id": "joystick1",
+      "top": 28.2,
+      "left": -215.4,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:GND.3", "bb1:tn.2", "black", [ "h14.44", "v-76.8", "h57.6", "v38.5" ] ],
+    [ "esp:3V3", "bb1:tp.1", "red", [ "h4.99", "v-38.4", "h153.6" ] ],
+    [ "bb1:tp.3", "bb1:4t.a", "red", [ "v0" ] ],
+    [ "btn1:1.l", "bb1:6t.e", "", [ "$bb" ] ],
+    [ "btn1:2.l", "bb1:4t.e", "", [ "$bb" ] ],
+    [ "btn1:1.r", "bb1:6b.f", "", [ "$bb" ] ],
+    [ "btn1:2.r", "bb1:4b.f", "", [ "$bb" ] ],
+    [ "btn2:1.l", "bb1:10t.e", "", [ "$bb" ] ],
+    [ "btn2:2.l", "bb1:8t.e", "", [ "$bb" ] ],
+    [ "btn2:1.r", "bb1:10b.f", "", [ "$bb" ] ],
+    [ "btn2:2.r", "bb1:8b.f", "", [ "$bb" ] ],
+    [ "btn3:1.l", "bb1:14t.e", "", [ "$bb" ] ],
+    [ "btn3:2.l", "bb1:12t.e", "", [ "$bb" ] ],
+    [ "btn3:1.r", "bb1:14b.f", "", [ "$bb" ] ],
+    [ "btn3:2.r", "bb1:12b.f", "", [ "$bb" ] ],
+    [ "btn4:1.l", "bb1:18t.e", "", [ "$bb" ] ],
+    [ "btn4:2.l", "bb1:16t.e", "", [ "$bb" ] ],
+    [ "btn4:1.r", "bb1:18b.f", "", [ "$bb" ] ],
+    [ "btn4:2.r", "bb1:16b.f", "", [ "$bb" ] ],
+    [ "bb1:tp.6", "bb1:8t.a", "red", [ "v0" ] ],
+    [ "bb1:6b.j", "esp:2", "green", [ "v0" ] ],
+    [ "esp:4", "bb1:10b.i", "green", [ "h19.2", "v9.6" ] ],
+    [ "esp:17", "bb1:14b.h", "green", [ "h9.6", "v9.6", "h9.6", "v9.6" ] ],
+    [ "esp:18", "bb1:18b.g", "green", [ "h19.2", "v28.8" ] ],
+    [ "bb1:tp.10", "bb1:12t.a", "red", [ "v0" ] ],
+    [ "bb1:tp.13", "bb1:16t.a", "red", [ "v0" ] ],
+    [ "esp:3V3", "joystick1:VCC", "red", [ "h-19.05", "v230.4", "h537.6" ] ],
+    [ "esp:GND.1", "joystick1:GND", "black", [ "h-9.45", "v124.8", "h566.4" ] ],
+    [ "joystick1:VERT", "esp:12", "green", [ "v0" ] ],
+    [ "esp:14", "joystick1:HORZ", "green", [ "h-163.05" ] ]
+  ],
+  "dependencies": {}
+}
