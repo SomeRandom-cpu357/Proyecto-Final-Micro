@@ -41,7 +41,7 @@ void loop() {
   // put your main code here, to run repeatedly:
   buttonInputs();
   joystickInputs();
-  delay(500);
+  delay(125);
   msg = 0;
 }
 
