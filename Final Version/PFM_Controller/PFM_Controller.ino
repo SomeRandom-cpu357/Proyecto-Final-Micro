@@ -1,3 +1,5 @@
+//EMITTER: Sends via ESP_Now the direction based on the controller's input
+
 #include <WiFi.h>
 #include <esp_now.h>
 
